@@ -1,0 +1,193 @@
+import type { Story } from "./types";
+
+export const stories: readonly Story[] = [
+  {
+    slug: "the-candle-auction",
+    title: "The Candle Auction",
+    shelf: "short-fiction",
+    date: "2026-12-21",
+    summary:
+      "A dead canon’s library is sold by the inch of candle: the last bid before the flame dies takes the lot. His housekeeper has eleven shillings and nineteen years’ practice at watching candles.",
+    art: {
+      src: "/art/candle-auction.webp",
+      alt: "A lit candle in a brass holder beside three leather-bound books, apricots, a pewter cup and cut pansies on a dark table.",
+    },
+    chapters: [
+      {
+        title: "By the Inch",
+        votes: 0,
+        body: [
+          "They sold the canon’s books in the room where he had died, because it had the best table.",
+          "Agnes had scrubbed that table on Monday. On Tuesday the auctioneer’s boy set a brass candlestick in the middle of it, took a knife from his belt, and cut a tallow candle down to one inch with the air of someone carving a joint. By then there were fourteen men in the room and all of them had kept their hats on.",
+          "“Gentlemen,” said the auctioneer, who was called Mr. Pell and had a cold, “you know the custom. We light the inch. You may bid while it burns. When it goes out, the last voice I heard has the lot. Not the loudest voice, Mr. Tull. The last.”",
+          "Mr. Tull, who kept a shop in St. Paul’s Churchyard and had once offered the canon four pounds for a book while the canon was still reading it, touched his hat and smiled at nobody.",
+          "Agnes stood by the door with the jug. She had been told she might stay to pour. Nineteen years she had kept this house, and for all nineteen the books had been hers in the way that weather belongs to a farmer: she had been out in them every day, and not one would have come if she had called. She knew which had worm. She knew which ones the canon took down when he was pleased with himself, and which he took down at three in the morning.",
+          "Lot fourteen was the herbal.",
+          "It did not look like much. The boards were the brown of a dog, and the spine had been mended with a strip of something that was probably glove. Inside were two hundred woodcuts of plants, each with its name set beneath in letters as thick as thumbs. That was how she had learned. *Rosemary*, said the page, and there was rosemary, and between the picture and the word a door had come open that nobody had told her was a door.",
+          "She had done it at night, by candle ends. She had never asked. She had simply found that there were always one or two stubs in the dish outside the library, too short for a gentleman and just long enough for a page, and she had taken them, and told herself that it was not stealing if it was tidying.",
+          "Eleven shillings were sewn into the hem of her apron. She had weighed them that morning in her palm, as if they might have grown.",
+          "The sermons went for two pounds. The Livy went for five. Each time the boy cut his inch and Mr. Pell lit it, the men talked over the flame as though it were a dull guest. They bid early, they bid loudly, and when the light shrank they all began to shout together and somebody won by accident.",
+          "Agnes poured the ale and watched. It was not the men she was watching.",
+          "“Lot fourteen,” said Mr. Pell, and blew his nose. “An herbal. Old. Some writing in it.”",
+          "The boy cut the candle. Mr. Tull took off his hat.",
+        ],
+        marginNotes: [
+          {
+            paragraph: 2,
+            author: "Ophelia",
+            body: "Sale by candle was a real custom. Pepys went to one in 1662 and came home with a trick for winning it. The trick is in Part 2.",
+          },
+          {
+            paragraph: 7,
+            author: "Ophelia",
+            body: "The candle ends were in the first draft only as scenery. Then they turned out to be the plot.",
+          },
+        ],
+      },
+      {
+        title: "What the Smoke Did",
+        votes: 0,
+        body: [
+          "“Two shillings,” said a man by the window, to be polite.",
+          "“Five,” said Mr. Tull. He had not looked at the book. He was looking at the others, one at a time, the way a man looks along a row of doors for the one that is not locked.",
+          "“Six,” said the window.",
+          "“Ten,” said Mr. Tull, and the window looked out of itself and was quiet.",
+          "The flame had taken well. It stood up straight on its inch of tallow, yellow and pleased. Agnes set the jug down on the sill, very softly, so that nobody would turn round and find that she had hands.",
+          "Nineteen years. She had lit the candles in that house and she had put them out, forty in a winter’s day, and she had sat up beside them with the canon’s cough on the other side of the wall. She knew what they did when a door was opened two rooms away. She knew what they did when they were lying. A candle will sink, and gutter, and drown to a blue bead, and every man in the room will start to shout; and then it will find a crumb of wick and stand up again and make fools of them.",
+          "It sank. “Eleven!” cried someone. “Twelve!” The flame stood up. Mr. Tull, who had not shouted, let his eyes rest on the ceiling. He had been to a great many of these.",
+          "“Twelve shillings I have,” said Mr. Pell.",
+          "She had eleven. She had known it all morning and it had not mattered, because until that moment it had only been a sum.",
+          "It sank again. It went to the bead. The room roared, thirteen, fourteen, and Mr. Tull opened his mouth at last with the whole of St. Paul’s Churchyard behind him and said, “One pound,” and shut it, like a purse. It was done beautifully. The bead shivered. It was a hair from out.",
+          "But the smoke was still rising.",
+          "It went up from the wick in a thread, as it had gone up every night of her life; and Agnes, who had never in nineteen years spoken in that room without being spoken to, waited. She waited while the men breathed out. She waited while Mr. Pell put down his handkerchief and picked up his pen. The thread wavered, and stopped, and then, as it does, as it always does in the last instant and at no other time, the smoke turned over and went *down*.",
+          "“One pound,” said Agnes, “and a penny.”",
+          "The candle went out.",
+          "Nobody spoke. In the grey light Mr. Pell looked at the wick, and at Mr. Tull, and at the woman beside the ale jug with her apron in her fists.",
+          "“The last voice I heard,” he said slowly, “was the housekeeper’s.” And then, because he was a fair man with a cold and wanted his dinner: “You have a pound and a penny, mistress?”",
+          "“I have eleven shillings,” said Agnes. “And I have nineteen years’ wages the canon’s nephew has not yet settled, and he is standing behind you.”",
+          "She did not open it until the house was empty. She sat on the library step, where the dish used to be, and turned the thick pages by a whole new candle, a wax one, which she had bought. Rosemary. Rue. She had not known about the writing. She had thought Mr. Pell meant the names.",
+          "It was in the margins, small and brown and slanting, beside each plant, with a date. She read it the way she had first read anything, with a finger under it.",
+          "*A. has got as far as Fennel,* the canon had written. *Leave two tonight.*",
+        ],
+        marginNotes: [
+          {
+            paragraph: 11,
+            author: "Ophelia",
+            quote: "the smoke turned over",
+            body: "This is Pepys’s trick. A bidder told him that the smoke descends just as the flame goes out, so he knew exactly when to call.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "the-second-hand",
+    title: "The Second Hand",
+    shelf: "short-fiction",
+    date: "2026-11-30",
+    summary:
+      "A tutor buys a used copy of The Duchess of Malfi and finds a furious stranger arguing in its margins. Then, in the fourth act, the pencil stops.",
+    art: {
+      src: "/art/second-hand.webp",
+      alt: "An open book with a red pencil lying across the page, lit by a candle, with older books stacked behind it.",
+    },
+    chapters: [
+      {
+        title: "Pencil",
+        votes: 0,
+        body: [
+          "I bought the book because it was cheap and because somebody had been angry in it.",
+          "I need a lot of copies of *The Duchess of Malfi*. I teach it on Tuesdays and Thursdays to whoever turns up, and pupils lose books the way trees lose leaves. This one was in a box outside the shop with its back to the rain. I opened it at the first act and found, beside the steward’s speech about good government, in hard grey pencil: *Says who.*",
+          "She got worse. I decided straight away that it was a she, which I would have marked down in an essay. When the brothers warn the Duchess not to marry again, the margin said *Oh, here we go.* When Ferdinand threatened her with their father’s dagger, the margin had put down two exclamation marks and gone right through the paper. She underlined almost nothing. She did not admire. She read as if she had been handed the play by the police and asked whether she recognised anyone.",
+          "I should have rubbed it all out. That is what one does; the next pupil deserves a clean page. Instead I took it home and read the whole of Act Two with my coat on, and at the line where the Duchess eats the apricots I laughed out loud, because the margin said, *Well I would too.*",
+          "On Thursday I lent it to Hania, who was sixteen and had told me that she did not get on with plays.",
+          "“There’s writing in it,” she said.",
+          "“Ignore it.”",
+          "She gave me the look that instruction deserved. For ten minutes there was no sound at all, which in a lesson is either a disaster or the whole point. Then she said, not to me, “No, that’s not *fair*, he did tell her,” and picked up a pencil.",
+          "“That’s a library habit,” I said. “I mean, it isn’t. I mean, please don’t.”",
+          "“She’s wrong, though.”",
+          "I looked. She was, a little. I gave Hania my own pencil, the good one, and that was the end of my authority and the beginning of the best month’s teaching I have ever done.",
+          "They argued through Act Three. Hania wrote small and round and pressed too lightly; the stranger, thirty years ahead of her or fifty, bore down like a nail. They disagreed about Antonio. They agreed about Bosola and were both annoyed. I set essays and got back three pages where I had asked for one.",
+          "And then we came to the fourth act, the prison, the madmen, the cord; and Hania turned the page, and turned it back, and said, “She’s stopped.”",
+          "The margin was white. We went on, page after page. There was nothing beside the strangling and nothing beside *Cover her face.* There was nothing in the fifth act at all.",
+          "“What happened to her?” said Hania.",
+        ],
+        marginNotes: [
+          {
+            paragraph: 3,
+            author: "Ophelia",
+            body: "The apricots are Webster’s, act 2, scene 1. Bosola offers them to find out whether the Duchess is pregnant. She eats them all.",
+          },
+        ],
+      },
+      {
+        title: "Rubbing",
+        votes: 0,
+        body: [
+          "I gave Hania the sensible answers. People get bored. Terms end. Books get sold in a house move by someone who has not looked inside. She had probably passed her exam, I said, and become a solicitor.",
+          "“She didn’t get bored,” said Hania. “She was *shouting*.”",
+          "It rained all the next week. I found that I minded. I had started leaving a space for the stranger in my head when I planned a lesson, a kind of empty chair, and now when I came to the fourth act I heard only myself, being reasonable. I have read a good deal of criticism about that scene. None of it has ever gone through the paper.",
+          "On the Thursday, Hania arrived early, which had not happened before, and did not take off her coat.",
+          "“Have you got a light?” she said. “Not a *light* light. A lamp. Something low.”",
+          "I had a candle, for power cuts. I lit it, feeling foolish, and she took the book from me and tilted it until the flame was shining almost flat along the page.",
+          "I have looked at that page, I suppose, two hundred times. It is the one where they have shown her the bodies and sent in the madmen and told her there is nothing left of her, no husband, no children, no title worth having; and Bosola has as good as told her that she is nobody now. In the low light the white margin was not white. It was full of shadows. It was dented from top to bottom.",
+          "“She didn’t stop,” said Hania. “Her pencil did. The lead broke, look, there’s a scratch where it went. And she just kept *going*.”",
+          "She had brought a stub of soft pencil, the kind for drawing. She laid it on its side and began to rub, very lightly, up and down, the way you would take the pattern off a coin; and the grey came down over the paper like evening, and the words stayed white.",
+          "They were hard to read. Some of it was only pressure. But opposite the line, the great one, the six words that everyone who has read the play has by heart, *I am Duchess of Malfi still*, somebody had once leaned on a broken pencil with all her strength and written:",
+          "*And I am still reading.*",
+          "Neither of us said anything for a while. The candle did what candles do.",
+          "Then Hania turned to the last page, the blank one that printers leave at the back, and smoothed it flat, and wrote her name there, and the date. She thought about it. Underneath, in the small round hand that had started to press a good deal harder, she put: *Now you.*",
+          "She held the book out to me. I am a professional. I know perfectly well what one does with a school copy.",
+          "I sharpened the pencil first.",
+        ],
+        marginNotes: [
+          {
+            paragraph: 9,
+            author: "Ophelia",
+            quote: "I am Duchess of Malfi still",
+            body: "Act 4, scene 2. She says it to the man who has come to kill her. It is the *still* that does it.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "the-prompter",
+    title: "The Prompter",
+    shelf: "short-fiction",
+    date: "2026-10-26",
+    summary:
+      "For thirty-one years Miss Oduya has sat behind the curtain with the script on her knee, and Mr. Vane has never once needed her. Tonight is his last performance.",
+    art: {
+      src: "/art/prompter.webp",
+      alt: "A candle, a closed book with a page of script on it and a metal cup in front of a heavy burgundy stage curtain.",
+    },
+    chapters: [
+      {
+        title: "The Prompter",
+        votes: 0,
+        body: [
+          "The best seat in the Alhambra Theatre faced the wrong way. It was a kitchen chair, tucked behind the edge of the curtain on the left-hand side, and Miss Oduya had sat in it for thirty-one years with the script on her knee and a shaded lamp at her elbow, saying nothing.",
+          "That was the work. A prompter who is heard is a prompter whose actors have failed; a prompter who is never heard is furniture. She followed every line with her finger. She breathed when they breathed. She had whispered *Birnam* to a Macbeth, and *handbag* to a Lady Bracknell who had simply gone blank with joy, and she had never told a soul which ones.",
+          "But she had never given a word to Mr. Vane.",
+          "He had come to the Alhambra the same autumn that she did. He had played sons there, then husbands, then fathers, and was now well into ghosts. In thirty-one years he had not dried, not fluffed, not so much as reached for a line and found it on the second shelf. “You must get awfully bored with me,” he had said to her once, at a Christmas party, holding two glasses and only then noticing that he had meant one for her. She had said, “No.” It was, she worked out afterwards, the only word of her own that he had ever heard her speak.",
+          "On the last night there were flowers in the foyer, and people had come who had not come for years. He was playing Prospero. Naturally he was. She turned the pages; he turned the island; and the evening ran down towards its end like water finding a drain.",
+          "Then he came forward for the epilogue, alone, with his hands open. He looked at the full house. He said that his charms were all overthrown. He said that what strength he had was his own.",
+          "And he stopped.",
+          "It was not a pause. She knew his pauses; she could have drawn them. It went on. Somebody in the circle put a hand over her mouth. Miss Oduya’s finger was already on the line, and her heart was going like a stagehand on a ladder, and thirty-one years of silence stood up in her throat all at once.",
+          "She gave it to him. She did not whisper. It came out clear and low and perfectly placed, the voice of a woman who had been listening to actors all her life, and it went past the curtain and the lamp and the edge of the stage and all the way up to the gods.",
+          "Mr. Vane did not take the line. He turned round, away from the audience, which is a thing one never does. He looked straight into the dark behind the curtain, at the kitchen chair, and he smiled like a man who has found the second glass.",
+          "“There,” he said to the house. “I did so want you all to hear her.”",
+          "Then he held out his hand, and waited. And it was very quiet, and it was not, she understood, a thing that could be prompted.",
+        ],
+        marginNotes: [
+          {
+            paragraph: 5,
+            author: "Ophelia",
+            body: "The Tempest, epilogue. Prospero asks the audience to let him go. It is the best speech in Shakespeare for a last night.",
+          },
+        ],
+      },
+    ],
+  },
+];
